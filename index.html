@@ -58,7 +58,7 @@ body{margin:0;background:var(--bg);color:var(--tx);font-family:Vazirmatn,Tahoma,
 .slot{position:absolute;display:flex;align-items:center;justify-content:center;text-align:center;border:2px dashed #5b4bd6;border-radius:8px;background:rgba(91,75,214,.09);color:#1d2748;font-weight:700;font-size:clamp(9px,2.7cqw,15px);line-height:1.2}
 .slot.ok{border:2px solid #0aa57d;background:#d9f7ec;color:#08694f}
 .slot.no{border:2px solid #d9532f;background:#ffe6df;color:#b23a1a;animation:sh .35s}
-.lw{display:flex;gap:12px;align-items:flex-start}.lw .lab{flex:1 1 0;min-width:0}#bank{display:flex;flex-direction:column;gap:8px;margin:10px 0;width:180px;flex:none}#bank .chip{max-width:none}@media(max-width:700px){.lw{flex-direction:column}#bank{width:auto;flex-direction:row;flex-wrap:wrap}#bank .chip{max-width:190px}.lw .lab{width:100%}}
+.lw{display:flex;gap:12px;align-items:flex-start}.lw .lab{flex:1 1 0;min-width:0}#bank{display:flex;flex-direction:column;gap:8px;margin:10px 0;width:180px;flex:none}#bank .chip{max-width:none}@media(max-width:700px){.lw{flex-direction:column;align-items:stretch}.lw .lab{width:100%;flex:none;min-width:0;align-self:stretch}#bank{width:auto;flex-direction:row;flex-wrap:wrap}#bank .chip{max-width:190px}}
 .chip{touch-action:none;user-select:none;cursor:grab;background:var(--card);border:2px solid var(--line);border-radius:14px;padding:6px 10px;max-width:190px;position:relative}
 .chip small{display:block;color:var(--mut);font-size:.72rem;line-height:1.5}
 .chip.sel{border-color:var(--pri);background:var(--line)}
